@@ -6,7 +6,9 @@ const os = require('node:os');
 const { spawnSync } = require('node:child_process');
 const { transform, EDITS, HELPER } = require('../tools/patch-next-bot-xray.cjs');
 const DIRS = ['app/site/next/js', 'app/site/_assets/r20261021-1/next/js'];
-const read = (dir, name) => fs.readFileSync(path.join(__dirname, '..', dir, name), 'utf8');
+// Later patches stack on this one, so undo them first (peek-path-v1 edits some of the same lines).
+const later = [require('../tools/patch-peek-path.cjs')];
+const read = (dir, name) => later.reduceRight((s, p) => p.EDITS[name] ? p.unpatch(name, s) : s, fs.readFileSync(path.join(__dirname, '..', dir, name), 'utf8'));
 // The bundle before next-bot-xray-v1, rebuilt by undoing each edit (each must be there exactly once).
 function unpatched(name, s) {
   for (const [a, b] of EDITS[name]) { assert.equal(s.split(b).length - 1, 1, `${name}: patched text missing: ${b.slice(0, 60)}`); s = s.replace(b, () => a); }

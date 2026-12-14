@@ -4356,5 +4356,7 @@
  "Visuals › Enemy outlines": "视觉 › 敌人描边",
  "190px · zoom ×1.5": "190px · 缩放 ×1.5",
  "蹲和移动的BOT开枪会准些，没有随机生成，路线是B大往Bs走 HP refills on every kill.": "蹲和移动的BOT开枪会准些，没有随机生成，路线是B大往Bs走。每次击杀回满血。",
- "Ascent HOLD A SITE": "亚海悬城 防守 A 点"
+ "Ascent HOLD A SITE": "亚海悬城 防守 A 点",
+ "Peek route": "拉枪路线",
+ "Draws how to clear the drill on the ground, worked out from the map, the bots and where you stand: follow the line hidden, swing out at the ring to open one angle at a time, and pre-aim the amber dot. Leave the line and it re-plans from where you are": "根据地图、bot 和你所在的位置，在地面上画出清点的走法：沿着线隐蔽前进，在圆环处大拉打开一个角度，并预瞄黄色圆点。离开路线后会从你当前位置重新规划"
 }

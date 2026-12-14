@@ -4284,5 +4284,7 @@
  "Video › Smoothness": "ビデオ › なめらかさ",
  "Visuals › Enemy outlines": "ビジュアル › 敵の輪郭",
  "190px · zoom ×1.5": "190px · ズーム ×1.5",
- "Ascent HOLD A SITE": "アセント Aサイト防衛"
+ "Ascent HOLD A SITE": "アセント Aサイト防衛",
+ "Peek route": "ピークルート",
+ "Draws how to clear the drill on the ground, worked out from the map, the bots and where you stand: follow the line hidden, swing out at the ring to open one angle at a time, and pre-aim the amber dot. Leave the line and it re-plans from where you are": "地面にドリルのクリア方法を表示します。マップ、ボット、あなたの位置から計算されます。ラインに沿って隠れたまま進み、リングで大きく出て角を1つずつ開け、黄色の点にプリエイムしましょう。ラインを外れると今いる場所から再計算します"
 }

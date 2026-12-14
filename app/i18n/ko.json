@@ -4357,5 +4357,7 @@
  "Video › Smoothness": "비디오 › 부드러움",
  "Visuals › Enemy outlines": "비주얼 › 적 윤곽선",
  "190px · zoom ×1.5": "190px · 확대 ×1.5",
- "Ascent HOLD A SITE": "어센트 A 사이트 지키기"
+ "Ascent HOLD A SITE": "어센트 A 사이트 지키기",
+ "Peek route": "피크 루트",
+ "Draws how to clear the drill on the ground, worked out from the map, the bots and where you stand: follow the line hidden, swing out at the ring to open one angle at a time, and pre-aim the amber dot. Leave the line and it re-plans from where you are": "맵, 봇, 내 위치를 바탕으로 드릴을 정리하는 방법을 바닥에 그려 줘요. 선을 따라 숨은 채로 이동하고, 링에서 넓게 나가 각을 하나씩 열고, 노란 점에 프리에임하세요. 선을 벗어나면 지금 위치에서 다시 계산해요"
 }

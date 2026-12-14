@@ -1620,5 +1620,7 @@
   "Your tracer thickness": "Толщина ваших трассеров",
   "Your VALORANT sensitivity in other games": "Чувствительность из VALORANT в других играх",
   "Your weapon": "Ваше оружие",
-  "{} body hits": "Попадания в корпус: {}"
+  "{} body hits": "Попадания в корпус: {}",
+  "Peek route": "Маршрут пиков",
+  "Draws how to clear the drill on the ground, worked out from the map, the bots and where you stand: follow the line hidden, swing out at the ring to open one angle at a time, and pre-aim the amber dot. Leave the line and it re-plans from where you are": "Рисует на земле, как зачистить тренировку, исходя из карты, ботов и вашей позиции: идите по линии скрытно, выходите широко у кольца, открывая по одному углу, и держите прицел на жёлтой точке. Сойдёте с линии — маршрут пересчитается от вашего места"
 }
